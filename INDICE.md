@@ -13,7 +13,7 @@
 - [Art. 8. · (Divieto di indagini sulle opinioni)](art-008.md)
 - [Art. 9. · (Tutela della salute e dell'integrita' fisica)](art-009.md)
 - [Art. 10. · (Lavoratori studenti)](art-010.md)
-- [Art. 11. · (Attivita' culturali, ricreative e assistenziali)](art-011.md)
+- [Art. 11.](art-011.md)
 - [Art. 12. · (Istituti di patronato)](art-012.md)
 - [Art. 13. · (Mansioni del lavoratore)](art-013.md)
 - [TITOLO II · DELLA LIBERTA' SINDACALE](altro/chp_II.md)
