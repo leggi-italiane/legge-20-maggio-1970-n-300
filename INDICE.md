@@ -39,8 +39,6 @@
 - [art. 31](art-031.md)
 - [Art. 32. · (Permessi ai lavoratori chiamati a funzioni pubbliche elettive)](art-032.md)
 - [TITOLO V · NORME SUL COLLOCAMENTO](altro/chp_V.md)
-- [Art. 33. · (Collocamento)](art-033.md)
-- [Art. 34. · (Richieste nominative di manodopera)](art-034.md)
 - [TITOLO VI · DISPOSIZIONI FINALI E PENALI](altro/chp_VI.md)
 - [Art. 35. · (Campo di applicazione)](art-035.md)
 - [Art. 36. · (Obblighi dei titolari di benefici accordati dallo Stato e degli appaltatori di opere pubbliche)](art-036.md)
