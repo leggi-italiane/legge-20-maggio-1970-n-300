@@ -21,7 +21,7 @@
 - [Art. 15. · (Atti discriminatori)](art-015.md)
 - [Art. 16. · (Trattamenti economici collettivi discriminatori)](art-016.md)
 - [Art. 17. · (Sindacati di comodo)](art-017.md)
-- [Art. 18. · (Reintegrazione nel posto di lavoro)](art-018.md)
+- [Art. 18. · Tutela del lavoratore in caso di licenziamento illegittimo](art-018.md)
 - [TITOLO III · DELL'ATTIVITA' SINDACALE](altro/chp_III.md)
 - [Art. 19. · (Costituzione delle rappresentanze sindacali aziendali)](art-019.md)
 - [Art. 20. · (Assemblea)](art-020.md)
