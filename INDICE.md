@@ -6,7 +6,7 @@
 - [Art. 1. · (Liberta' di opinione)](art-001.md)
 - [Art. 2. · (Guardie giurate)](art-002.md)
 - [Art. 3. · (Personale di vigilanza)](art-003.md)
-- [Art. 4. · (Impianti audiovisivi e altri strumenti di controllo).](art-004.md)
+- [Art. 4. · (Impianti audiovisivi e altri strumenti di controllo)](art-004.md)
 - [Art. 5. · (Accertamenti sanitari)](art-005.md)
 - [Art. 6. · (Visite personali di controllo)](art-006.md)
 - [Art. 7. · (Sanzioni disciplinari)](art-007.md)
